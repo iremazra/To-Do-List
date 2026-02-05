@@ -1,0 +1,35 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Sanal ortam klasörleri
+.venv/
+venv/
+env/
+ENV/
+
+# IDE / editör klasörleri
+.vscode/
+.idea/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# Log dosyaları
+*.log
+
+# Test / coverage çıktıları
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Ortam dosyaları (varsa)
+.env
+.env.*
+
+# Uvicorn / PID dosyaları
+*.pid
+
+# Alembic migrations (isteğe bağlı dışarıda bırakılabilir)
+migrations/
